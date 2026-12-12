@@ -2,7 +2,7 @@
 
 # 📜 Official Rules — CLI Dungeon
 
-**CLI Dungeon** is a **1-week** challenge focused on AI-assisted software engineering under constraints: build a simple terminal RPG using **exclusively the cheapest/lightest AI model available, set to minimum effort**.
+**CLI Dungeon** is a challenge focused on AI-assisted software engineering under constraints: build a simple terminal RPG using **exclusively the cheapest/lightest AI model available, set to minimum effort**.
 
 ---
 
@@ -31,7 +31,7 @@ Since participants use different platforms and plans, follow these equivalents:
 
 ## 2. Mandatory Minimum Scope (4 Pillars)
 
-To keep the challenge achievable in **1 week** with a complete game loop, your terminal RPG must implement at least:
+To keep the challenge focused with a complete game loop, your terminal RPG must implement at least:
 
 1. **Start**
    - Clear entry flow (e.g., title screen, menu, intro, or basic character setup) leading into gameplay.
@@ -47,10 +47,10 @@ To keep the challenge achievable in **1 week** with a complete game loop, your t
 
 ## 3. Tech Stack & Timeline
 
-- **Timeline:** **1 week** (7 calendar days from when you start your challenge).
+- **End Date (Timeline):** **currently undetermined (TBD)** — submissions remain open until an official closing date is announced.
 - **Language:** any language (Python, Go, Rust, TypeScript/Node.js, C, C++, Ruby, Bash, etc.).
 - **Terminal UI (TUI/CLI):** anything goes! Plain `stdin`/`stdout` text or rich TUI libraries such as *Textual*, *Rich*, *Bubbletea*, *Ratatui*, *Ink*, *ncurses*, etc.
-- **Extras:** additional mechanics (maps, inventory, ASCII art/animations, save/load, enemy variety) are welcome as long as the 4 core pillars are delivered within the 1-week scope.
+- **Extras:** additional mechanics (maps, inventory, ASCII art/animations, save/load, enemy variety) are welcome as long as the 4 core pillars are solidly delivered.
 
 ---
 

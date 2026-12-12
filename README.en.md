@@ -1,21 +1,21 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/graph.svg?title=CLI+Dungeon&subtitle=1-week+terminal+RPG+challenge+using+the+lightest+AI&align=left&mode=dark" />
-    <img alt="CLI Dungeon" src="https://shieldcn.dev/header/graph.svg?title=CLI+Dungeon&subtitle=1-week+terminal+RPG+challenge+using+the+lightest+AI&align=left&mode=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/graph.svg?title=CLI+Dungeon&subtitle=Terminal+RPG+challenge+using+only+the+lightest+AI&align=left&mode=dark" />
+    <img alt="CLI Dungeon" src="https://shieldcn.dev/header/graph.svg?title=CLI+Dungeon&subtitle=Terminal+RPG+challenge+using+only+the+lightest+AI&align=left&mode=light" />
   </picture>
 </p>
 
 <p align="center"><b>English</b> · <a href="README.md">Português (BR)</a></p>
 
 <p align="center">
-  <img alt="Duration: 1 Week" src="https://shieldcn.dev/badge/Duration-1_Week-0EA5E9.svg?variant=branded&size=sm" />
+  <img alt="End Date: TBD" src="https://shieldcn.dev/badge/End_Date-TBD-0EA5E9.svg?variant=branded&size=sm" />
   <img alt="Scope: Start, Battle, Shop, End" src="https://shieldcn.dev/badge/Scope-Start_%E2%80%A2_Battle_%E2%80%A2_Shop_%E2%80%A2_End-10B981.svg?variant=branded&size=sm" />
   <img alt="AI: Cheapest Model / Minimum Effort" src="https://shieldcn.dev/badge/AI-Lightest_Model_(Min_Effort)-F59E0B.svg?variant=branded&size=sm" />
 </p>
 
 # 📖 About
 
-**CLI Dungeon** is a **1-week** practical challenge to build a **simple terminal RPG** with one core constraint that changes everything: **you may only use the cheapest/lightest AI model available, set to minimum effort** (no advanced reasoning mode).
+**CLI Dungeon** is a practical challenge to build a **simple terminal RPG** with one core constraint that changes everything: **you may only use the cheapest/lightest AI model available, set to minimum effort** (no advanced reasoning mode).
 
 Asking a frontier reasoning model to one-shot an entire terminal RPG isn't fun anymore. Taming a fast, constrained model forces real engineering habits: **clean architecture, breaking work into small tasks, and actually reviewing the generated code**.
 
@@ -34,7 +34,7 @@ Asking a frontier reasoning model to one-shot an entire terminal RPG isn't fun a
 
 # 💻 Getting Started & Submitting
 
-1. Create your own repository for the game and build it within **1 week** following [RULES.md](RULES.md).
+1. Create your own repository for the game and build it before the end date (currently **TBD**) following [RULES.md](RULES.md).
 2. Make sure your repository includes:
    - clear setup and run instructions in its `README.md`;
    - a note stating which AI model and effort setting you used;

@@ -2,7 +2,7 @@
 
 # 📜 Regras Oficiais — CLI Dungeon
 
-O **CLI Dungeon** é um desafio de **1 semana** focado em engenharia de software assistida por IA sob restrição: construir um RPG simples no terminal usando **exclusivamente o modelo de IA mais barato/leve disponível, com effort no mínimo**.
+O **CLI Dungeon** é um desafio focado em engenharia de software assistida por IA sob restrição: construir um RPG simples no terminal usando **exclusivamente o modelo de IA mais barato/leve disponível, com effort no mínimo**.
 
 ---
 
@@ -31,7 +31,7 @@ Como nem todo mundo usa a mesma plataforma ou plano pago, use a equivalência ab
 
 ## 2. Escopo Mínimo Obrigatório (4 Pilares)
 
-Para que o desafio caiba em **1 semana** e tenha um ciclo de jogo completo, seu RPG deve rodar no terminal e implementar no mínimo:
+Para manter o desafio enxuto e com um ciclo de jogo completo, seu RPG deve rodar no terminal e implementar no mínimo:
 
 1. **Início**
    - Fluxo claro de entrada no jogo (ex.: menu inicial, título, introdução ou criação/escolha básica de personagem) e transição para a partida.
@@ -47,10 +47,10 @@ Para que o desafio caiba em **1 semana** e tenha um ciclo de jogo completo, seu 
 
 ## 3. Tecnologia, Linguagem e Prazo
 
-- **Prazo:** **1 semana** (7 dias corridos a partir do início do seu desafio).
+- **Data de fim (Prazo):** **indeterminada no momento** — as submissões seguem abertas até que uma data de encerramento seja definida.
 - **Linguagem:** livre (Python, Go, Rust, TypeScript/Node.js, C, C++, Ruby, Bash, etc.).
 - **Interface de Terminal (TUI/CLI):** livre! Pode ser texto puro (`stdin`/`stdout`) ou usar bibliotecas visuais como *Textual*, *Rich*, *Bubbletea*, *Ratatui*, *Ink*, *ncurses*, entre outras.
-- **Originalidade e extras:** sistemas extras (mapa, inventário avançado, áudio ASCII, animações, save/load, múltiplos inimigos) são bem-vindos, desde que não comprometam os 4 pilares obrigatórios dentro do prazo.
+- **Originalidade e extras:** sistemas extras (mapa, inventário avançado, áudio ASCII, animações, save/load, múltiplos inimigos) são bem-vindos, desde que os 4 pilares obrigatórios funcionem bem no conjunto final.
 
 ---
 
